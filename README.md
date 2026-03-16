@@ -1,0 +1,2 @@
+# Sergiu-
+pkg upgrade git
